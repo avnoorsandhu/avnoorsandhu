@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Avnoor 👋
+# Hi, I'm Avnoor! 👋
 
 ### Incoming Mathematics Student @ University of Waterloo
 
